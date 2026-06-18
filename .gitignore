@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Test coverage
+coverage/
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/

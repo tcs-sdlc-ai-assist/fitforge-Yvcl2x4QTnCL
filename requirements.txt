@@ -1,0 +1,2 @@
+# Top-level requirements - references backend dependencies
+-r backend/requirements.txt
